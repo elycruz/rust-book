@@ -8,7 +8,7 @@ edition = "2018"
 
 [dependencies]
 regex = "1.2.1"
-rand = "0.7.0"
+rand = "0.8.6"
 clap = "2.33.0"
 
 [[bin]]
